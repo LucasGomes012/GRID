@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+.casa{
+    display: grid; /*ativa o display de grade*/
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100vh;
+    background-color: chocolate;
+    grid-template-areas:
+    "sala sala lavanderia"
+    "quarto sala2 sala2"
+    "quarto banheiro cozinha"
+    ;
+}
+
+.sala{
+    background-color: brown;
+    grid-area: sala;
+}
+.sala2{
+    background-color: brown;
+    grid-area: sala2
+}
+.lavanderia{
+    background-color: forestgreen;
+    grid-area: lavanderia;
+}
+.quarto{
+    background-color: lime;
+    grid-area: quarto;
+}
+.banheiro{
+    background-color: midnightblue;
+    grid-area: banheiro;
+}
+.cozinha{
+    background-color: aquamarine;
+    grid-area: cozinha;
+}
